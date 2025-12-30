@@ -1,0 +1,3 @@
+This is a simple word counter program.
+for an internship program in codveda technology.
+It counts the number of words in a file.
